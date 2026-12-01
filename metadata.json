@@ -1,22 +1,17 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Maths: Polynomial Functions",
+    "slug": "maths-polynomial-functions",
+    "description": "Defines what is meant by a polynomial function.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "maths"
     ],
-    "duration": 0,
+    "duration": 2,
     "prerequisites": [
-        "",
-        ""
+        "maths-function-notation"
     ],
     "related": [
-        "",
-        ""
     ]
 }
